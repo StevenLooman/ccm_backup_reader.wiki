@@ -75,4 +75,4 @@ encoding used in Release 7.2 or later.
 ```
 
 
-[](https://www-01.ibm.com/support/docview.wss?uid=swg21325223)
+More database information: [How to recognize and correct ccmdb check errors in Rational Synergy with Informix On-Line 7.x, 9.x, 10.x and 11.x database server](https://www-01.ibm.com/support/docview.wss?uid=swg21325223)
